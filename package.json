@@ -1,20 +1,25 @@
 {
-  "name": "web",
-  "version": "0.1.0",
+  "name": "controlavance-web",
+  "version": "1.0.0",
   "private": true,
+  "description": "ControlAvance I&C - Dashboard de Performance Factor",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "start:prod": "NODE_ENV=production npm run build && npm run start",
+    "lint": "eslint",
+    "test": "echo \"Tests no configurados\""
   },
   "dependencies": {
+    "better-sqlite3": "^12.8.0",
     "next": "16.2.2",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -22,5 +27,9 @@
     "eslint-config-next": "16.2.2",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
   }
 }
